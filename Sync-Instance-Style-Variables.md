@@ -1,1 +1,1 @@
-Welcome to the module-mui-styles wiki!
+# Zesty instance styles-variables sync next starter app
